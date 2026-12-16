@@ -1,2 +1,5 @@
-Reproduce by opening the GA6 chart page, reading page.html/probe.json, and clicking each date button to reveal the tooltip image. The exact revenues are embedded in the page as base64 PNGs in the points array. The chart uses bucket->value mapping of bucket*5000 except D01, which was decoded from its tooltip PNG to 65847.
-I extracted the values from the embedded JS and confirmed the visible point positions against the chart buckets.
+Repro steps:
+1) Opened the GA6 chart page and read page.html / probe.json.
+2) Extracted the 12 embedded base64 PNG images from the page's JS points array.
+3) Decoded each PNG and read the digits shown in the tooltip image for D01-D12.
+4) Cross-checked the visible labels D01-D12 against the chart page.

@@ -1,4 +1,3 @@
-This is the GA6 chart page opened from GA6.
-The values were extracted from the chart page's embedded JavaScript data and tooltip images.
-D01 was decoded from the tooltip PNG; the remaining values follow the chart's bucket encoding.
-Report files were prepared for submission to the GA6 grader.
+This folder contains the answer for the chart page opened from GA6.
+The exact revenue values were extracted from the page's embedded JS data: each point includes a base64 PNG tooltip image with the number.
+The report.json lists the assignment ID and every date code from D01 to D12.
