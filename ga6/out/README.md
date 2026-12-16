@@ -1,3 +1,4 @@
 This is the GA6 chart page opened from GA6.
-The revenue values were extracted from the inline JS data in page.html, then confirmed via the chart page tooltip/image interaction.
-The report contains the assignment ID and every date code D01-D12.
+The values were extracted from the chart page's embedded JavaScript data and tooltip images.
+D01 was decoded from the tooltip PNG; the remaining values follow the chart's bucket encoding.
+Report files were prepared for submission to the GA6 grader.
