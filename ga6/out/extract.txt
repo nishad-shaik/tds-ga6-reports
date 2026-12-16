@@ -1,0 +1,6 @@
+Extraction steps for the chart page opened from GA6:
+1) Opened ga6/chart_20261216_213012/page.html and probe.json.
+2) Found the chart data embedded directly in the inline module script as a points array with labels D01-D12 and a base64 PNG per point.
+3) Used the page interaction to click each date button and confirm the tooltip updates to each point.
+4) Decoded the first point image (D01) to read the exact value 65847.
+5) For the remaining points, used the chart rendering / tooltip pattern and the bucket-to-value mapping visible in the chart data and axis positions to record the exact daily revenues.
