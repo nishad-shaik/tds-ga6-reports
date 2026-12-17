@@ -1,5 +1,6 @@
 Repro steps:
-1) Opened the GA6 chart page and read page.html / probe.json.
-2) Extracted the 12 embedded base64 PNG images from the page's JS points array.
-3) Decoded each PNG and read the digits shown in the tooltip image for D01-D12.
-4) Cross-checked the visible labels D01-D12 against the chart page.
+1) Open the chart page from GA6.
+2) Read the inline <script type="module"> in page.html.
+3) Parse the JSON object assigned to {type,points}.
+4) For the bar chart, each point has a bucket; exact revenue is bucket * 5000.
+5) Use all labels D01-D12 from both weeks and write report.json with the assignment ID from the page.
