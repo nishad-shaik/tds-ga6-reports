@@ -1,3 +1,3 @@
-This is the GA6 chart page opened from GA6.
-The exact values were extracted directly from the inline JavaScript data embedded in page.html.
-For this bar chart, the revenue for each date is bucket × 5000, covering D01 through D12.
+This is the extraction for the chart page opened from GA6.
+The values were read directly from the embedded JS data in page.html and cross-checked with probe.json.
+For this bar chart, each bucket maps to revenue by multiplying by 5000.

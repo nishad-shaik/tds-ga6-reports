@@ -1,6 +1,5 @@
-Repro steps:
-1) Open the chart page from GA6.
-2) Read the inline <script type="module"> in page.html.
-3) Parse the JSON object assigned to {type,points}.
-4) For the bar chart, each point has a bucket; exact revenue is bucket * 5000.
-5) Use all labels D01-D12 from both weeks and write report.json with the assignment ID from the page.
+1. Opened the chart page from GA6 and inspected the saved files.
+2. Read page.html / probe.json to find the embedded JS data: type=bar and points D01-D12 with bucket values.
+3. Used the page's own encoding rule for bars: revenue = bucket * 5000.
+4. Cross-checked the buckets against the chart labels and the point data in the script.
+5. Values reported in report.json are exact whole-dollar revenues for all dates D01-D12.
