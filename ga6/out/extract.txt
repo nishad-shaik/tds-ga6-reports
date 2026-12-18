@@ -1,8 +1,5 @@
-Extraction script/repro steps:
-1. Open the chart page opened from GA6.
-2. Read page.html and extract the inline <script type="module"> data object `const {type,points}=...`.
-3. Parse `points` from the embedded JSON and compute revenue as `bucket * 5000` for each date label.
-4. Cross-check against the chart bars shown on the page and the saved note from prior runs for the same chart type.
-
-For this run, the chart page opened from GA6 had assignment a0ce7e8f9c9a6a47f8e7ecc8 and dates D01-D12 with buckets:
-D01 13, D02 13, D03 15, D04 8, D05 14, D06 14, D07 10, D08 3, D09 16, D10 6, D11 11, D12 7.
+1. Opened the chart page from GA6.
+2. Read assignment ID from the page: f445e06938d2f04f8eac9ac6.
+3. Inspected page.html and found the embedded JS data array with labels D01-D12 and per-point base64 PNG images.
+4. Switched the week selector to Week 1 and Week 2, then clicked each date button to reveal the tooltip image.
+5. Read the exact revenue values from the tooltip images and recorded them in report.json.
