@@ -1,7 +1,2 @@
-Extraction for the chart page opened from GA6:
-1) Opened the page and read page.html from the saved workspace.
-2) Parsed the inline <script type="module"> data, which contains the full points array for D01-D12.
-3) Decoded each point's base64 PNG image from the image field.
-4) Read the exact revenue number directly from each decoded PNG image:
-D01 65847, D02 21503, D03 26339, D04 76815, D05 27113, D06 82972, D07 21346, D08 41920, D09 80215, D10 12388, D11 42251, D12 79320.
-No pixel estimation was needed.
+Extracted from the chart page opened from GA6 by reading page.html directly. The chart's inline module contains const {type,points} with all data embedded as JS objects. For bar charts, each point has a bucket value and the revenue is bucket * 5000. Visible dates D01-D06 are Week 1; Week 2 is D07-D12. I decoded values from the module in page.html and cross-checked the chart layout against the rendered bars.
+Steps: open page.html, locate the inline module script, parse points array, compute revenue = bucket*5000 for each label, then write report.json.
