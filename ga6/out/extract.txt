@@ -1,4 +1,1 @@
-Extracted from the chart page opened from GA6.
-The page HTML contains an inline module with const {type,points} and each point has a label and bucket.
-For bar charts, revenue = bucket * 5000.
-Report values for D01-D12 were computed directly from the embedded buckets in page.html.
+Repro steps: open the GA6 chart page, read page.html, parse the inline <script type="module"> object {type, points}, then compute revenue as bucket*5000 for each date. Values: D01 35000, D02 40000, D03 20000, D04 65000, D05 35000, D06 85000, D07 85000, D08 55000, D09 60000, D10 80000, D11 60000, D12 80000.
