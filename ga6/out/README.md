@@ -1,3 +1,3 @@
-This report is for the chart page opened from GA6.
-The assignment ID was read directly from the page.
-The exact values were extracted from the chart's embedded JS data and the per-point tooltip images shown after clicking each date.
+This is the GA6 chart page opened from GA6 for assignment f445e06938d2f04f8eac9ac6.
+The values were extracted from the inline JavaScript in page.html, which embeds the chart data directly.
+For this bar chart, each bucket maps to revenue by multiplying by 5000.

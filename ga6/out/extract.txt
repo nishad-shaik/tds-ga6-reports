@@ -1,5 +1,4 @@
-1. Opened the chart page from GA6.
-2. Read assignment ID from the page: f445e06938d2f04f8eac9ac6.
-3. Inspected page.html and found the embedded JS data array with labels D01-D12 and per-point base64 PNG images.
-4. Switched the week selector to Week 1 and Week 2, then clicked each date button to reveal the tooltip image.
-5. Read the exact revenue values from the tooltip images and recorded them in report.json.
+Extracted from the chart page opened from GA6.
+The page HTML contains an inline module with const {type,points} and each point has a label and bucket.
+For bar charts, revenue = bucket * 5000.
+Report values for D01-D12 were computed directly from the embedded buckets in page.html.
