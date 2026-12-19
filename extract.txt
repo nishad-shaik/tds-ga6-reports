@@ -1,2 +1,31 @@
-Extracted from the chart page opened from GA6 by reading page.html directly. The chart's inline module contains const {type,points} with all data embedded as JS objects. For bar charts, each point has a bucket value and the revenue is bucket * 5000. Visible dates D01-D06 are Week 1; Week 2 is D07-D12. I decoded values from the module in page.html and cross-checked the chart layout against the rendered bars.
-Steps: open page.html, locate the inline module script, parse points array, compute revenue = bucket*5000 for each label, then write report.json.
+GA6 Revenue Observatory - Exact PNG Digit Extraction
+
+Assignment ID: f445e06938d2f04f8eac9ac6
+Source: the chart page opened from GA6 (saved offline as page.html).
+
+Method:
+1. Parse the assignment ID dynamically from the chart HTML.
+2. Parse all 12 points (D01-D12 across both weeks) from the inline
+   const {type,points}={...} script payload, ignoring bucket values and
+   canvas bar heights completely.
+3. Decode each point's embedded base64 PNG image (96x33 8-bit grayscale,
+   strictly 2-tone pixels, 5x7 bitmap font scaled 3x) with strict PNG
+   CRC validation and exact digit glyph matching (fail closed on any
+   unreadable, corrupted, missing, or duplicate point).
+4. Verify report.json against the saved original HTML before publishing.
+
+Extracted whole-dollar values (USD):
+  D01: 35129
+  D02: 40273
+  D03: 20921
+  D04: 65194
+  D05: 36689
+  D06: 84161
+  D07: 83150
+  D08: 57365
+  D09: 59797
+  D10: 78556
+  D11: 58905
+  D12: 81798
+
+Note: Earlier bucket * 5000 approximations were NOT used.
